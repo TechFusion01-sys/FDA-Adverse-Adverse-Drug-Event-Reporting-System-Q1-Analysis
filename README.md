@@ -131,4 +131,4 @@ Disproportionality does not prove incidence, clinical risk, or causation. Every 
 
 ## Author
 
-Muhammad Shahan, Pharm D
+Muhammad Shahan
